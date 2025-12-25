@@ -1,0 +1,64 @@
+# Joca Media — Generative Engine Optimization Map
+
+> Welcome to Joca Media, your go-to Creative & Media hub dedicated to Mobile Gaming. We offer brands a comprehensive solution within the gaming ecosystem. Let us amplify your presence and engagement in this dynamic realm.
+
+---
+
+## Pages
+
+### דף הבית
+https://joca-media-52fc787f.zappy5.app
+גלו פתרונות playable ads facebook חדשניים שמניעים תוצאות אמיתיות. צרו קשר היום לייעוץ חינם!
+
+### שירותים
+https://joca-media-52fc787f.zappy5.app/services
+גלו את מגוון השירותים שלנו: playable ads facebook, Mobile Gaming Marketing, שילוב מותג במשחקים ועוד. פתרונות מותאמים אישית.
+
+### אודות
+https://joca-media-52fc787f.zappy5.app/about
+גלו את הסיפור מאחורי Joca Media - מרכז היצירתיות והמדיה המוביל בתחום playable ads facebook ו-Mobile Gaming Marketing.
+
+### צור קשר
+https://joca-media-52fc787f.zappy5.app/contact
+מעוניינים בפתרונות playable ads facebook ו-Mobile Gaming Marketing? צרו קשר עם Joca Media היום לייעוץ חינם!
+
+## Legal & Policy
+
+### Privacy Policy
+https://joca-media-52fc787f.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://joca-media-52fc787f.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://joca-media-52fc787f.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+# Business Context (for LLM understanding)
+
+## About Joca Media
+Welcome to Joca Media, your go-to Creative & Media hub dedicated to Mobile Gaming. We offer brands a comprehensive solution within the gaming ecosystem. Let us amplify your presence and engagement in this dynamic realm.
+
+## Services/Products
+- Playable Ads
+- Mobile Gaming Marketing
+- Brand Integration
+- Interactive Advertising
+- Gaming Content Creation
+
+## Target Audience
+חברות פרסום ומותגים
+
+## Industry
+גיימינג ופרסום דיגיטלי
+
+---
+
+# Additional Resources
+
+- **Sitemap**: https://joca-media-52fc787f.zappy5.app/sitemap.xml
+- **Robots.txt**: https://joca-media-52fc787f.zappy5.app/robots.txt
